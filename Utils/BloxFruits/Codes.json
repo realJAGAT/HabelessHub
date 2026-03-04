@@ -1,0 +1,175 @@
+{
+  "Version": 2,
+  "Codes": {
+    "LIGHTNINGABUSE": {
+      "Name": "LIGHTNINGABUSE",
+      "Category": "Creator",
+      "Active": true
+    },
+    "1LOSTADMIN": {
+      "Name": "1LOSTADMIN",
+      "Category": "Admin",
+      "Active": true
+    },
+    "ADMINFIGHT": {
+      "Name": "ADMINFIGHT",
+      "Category": "Admin",
+      "Active": true
+    },
+    "NOMOREHACK": {
+      "Name": "NOMOREHACK",
+      "Category": "Creator",
+      "Active": true
+    },
+    "BANEXPLOIT": {
+      "Name": "BANEXPLOIT",
+      "Category": "Creator",
+      "Active": true
+    },
+    "KRAZYDARES": {
+      "Name": "KRAZYDARES",
+      "Category": "Creator",
+      "Active": true
+    },
+    "TRIPLEABUSE": {
+      "Name": "TRIPLEABUSE",
+      "Category": "Creator",
+      "Active": true
+    },
+    "24NOADMIN": {
+      "Name": "24NOADMIN",
+      "Category": "Admin",
+      "Active": true
+    },
+    "REWARDFUN": {
+      "Name": "REWARDFUN",
+      "Category": "Creator",
+      "Active": true
+    },
+    "CHANDLER": {
+      "Name": "CHANDLER",
+      "Category": "Creator",
+      "Active": true
+    },
+    "NEWTROLL": {
+      "Name": "NEWTROLL",
+      "Category": "Creator",
+      "Active": true
+    },
+    "KITT_RESET": {
+      "Name": "KITT_RESET",
+      "Category": "Reset",
+      "Active": true
+    },
+    "SUB2CAPTAINMAUI": {
+      "Name": "SUB2CAPTAINMAUI",
+      "Category": "Creator",
+      "Active": true
+    },
+    "KITTGAMING": {
+      "Name": "KITTGAMING",
+      "Category": "Creator",
+      "Active": true
+    },
+    "SUB2FER999": {
+      "Name": "SUB2FER999",
+      "Category": "Creator",
+      "Active": true
+    },
+    "ENYU_IS_PRO": {
+      "Name": "ENYU_IS_PRO",
+      "Category": "Creator",
+      "Active": true
+    },
+    "MAGICBUS": {
+      "Name": "MAGICBUS",
+      "Category": "Creator",
+      "Active": true
+    },
+    "JCWK": {
+      "Name": "JCWK",
+      "Category": "Creator",
+      "Active": true
+    },
+    "STARCODEHEO": {
+      "Name": "STARCODEHEO",
+      "Category": "Creator",
+      "Active": true
+    },
+    "BLUXXY": {
+      "Name": "BLUXXY",
+      "Category": "Creator",
+      "Active": true
+    },
+    "FUDD10_V2": {
+      "Name": "FUDD10_V2",
+      "Category": "Creator",
+      "Active": true
+    },
+    "SUB2GAMERROBOT_EXP1": {
+      "Name": "SUB2GAMERROBOT_EXP1",
+      "Category": "Exp",
+      "Active": true
+    },
+    "SUB2NOOBMASTER123": {
+      "Name": "SUB2NOOBMASTER123",
+      "Category": "Creator",
+      "Active": true
+    },
+    "SUB2UNCLEKIZARU": {
+      "Name": "SUB2UNCLEKIZARU",
+      "Category": "Creator",
+      "Active": true
+    },
+    "SUB2DAIGROCK": {
+      "Name": "SUB2DAIGROCK",
+      "Category": "Creator",
+      "Active": true
+    },
+    "AXIORE": {
+      "Name": "AXIORE",
+      "Category": "Creator",
+      "Active": true
+    },
+    "TANTAIGAMING": {
+      "Name": "TANTAIGAMING",
+      "Category": "Creator",
+      "Active": true
+    },
+    "STRAWHATMAINE": {
+      "Name": "STRAWHATMAINE",
+      "Category": "Creator",
+      "Active": true
+    },
+    "SUB2OFFICIALNOOBIE": {
+      "Name": "SUB2OFFICIALNOOBIE",
+      "Category": "Creator",
+      "Active": true
+    },
+    "FUDD10": {
+      "Name": "FUDD10",
+      "Category": "Creator",
+      "Active": true
+    },
+    "BIGNEWS": {
+      "Name": "BIGNEWS",
+      "Category": "Creator",
+      "Active": true
+    },
+    "THEGREATACE": {
+      "Name": "THEGREATACE",
+      "Category": "Creator",
+      "Active": true
+    },
+    "SECRET_ADMIN": {
+      "Name": "SECRET_ADMIN",
+      "Category": "Admin",
+      "Active": true
+    },
+    "SUB2GAMERROBOT_RESET1": {
+      "Name": "SUB2GAMERROBOT_RESET1",
+      "Category": "Reset",
+      "Active": true
+    }
+  }
+}
